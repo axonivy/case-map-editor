@@ -24,7 +24,7 @@
     "@axonivy/jsonrpc": "~14.0.3-next",
     "@axonivy/ui-components": "~14.0.3-next",
     "@axonivy/ui-icons": "~14.0.3-next",
-    "@tanstack/react-query": "^5.64",
+    "@tanstack/react-query": "^5.108.4",
     "i18next": "^25.0.0 || ^26.0.0",
     "react": "^18.2 || ^19.0",
     "react-i18next": "^16.0.0 || ^17.0.0"
@@ -34,7 +34,7 @@
     "@axonivy/ui-components": "next-14.0.3",
     "@axonivy/ui-icons": "next-14.0.3",
     "@tailwindcss/vite": "^4.3.3",
-    "@tanstack/react-query": "^5.101.4",
+    "@tanstack/react-query": "^5.108.4",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.2",
     "@types/react": "^19.2.18",
