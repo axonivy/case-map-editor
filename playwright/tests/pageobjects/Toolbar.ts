@@ -21,9 +21,9 @@ export class Toolbar {
   async openPalette(name: 'Processes') {
     await expect(async () => {
       const paletteBtn = this.locator.getByRole('button', { name });
-      await expect(paletteBtn).toHaveAttribute('data-state', 'closed');
+      await expect(paletteBtn).toHaveAttribute('aria-expanded', 'false');
       await paletteBtn.click();
-      await expect(paletteBtn).toHaveAttribute('data-state', 'open');
+      await expect(paletteBtn).toHaveAttribute('aria-expanded', 'true');
     }).toPass({ intervals: [100, 100, 100] });
     return new Palette(this.page);
   }
