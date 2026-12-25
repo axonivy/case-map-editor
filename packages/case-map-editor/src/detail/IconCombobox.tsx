@@ -2,8 +2,8 @@ import { Combobox, Flex, type ComboboxOption } from '@axonivy/ui-components';
 import { useMemo } from 'react';
 
 export const IconCombobox = ({ value, onChange }: { value: string; onChange: (value: string) => void }) => {
-  const icons = useMemo(() => extractIcons(), []);
-  const iconOptions = icons.map(icon => ({ value: icon }));
+  // keep the options reference stable, otherwise the Combobox resets the typed input on every re-render
+  const iconOptions = useMemo(() => extractIcons().map(icon => ({ value: icon })), []);
   return (
     <Flex alignItems='center' gap={2} className='w-full *:last:grow'>
       <div className='flex size-9.25 items-center justify-center rounded-sm border border-n200'>
